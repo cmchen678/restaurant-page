@@ -1,3 +1,95 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
 body {
-    background-color: rebeccapurple;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+nav {
+    padding: 1rem;
+    display: flex;
+    gap: 24px;
+}
+
+#content {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    height: 75vh;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.text-container {
+    text-align: center;
+    text-shadow:     
+        0px 1px 3px rgba(0, 0, 0, 0.8),
+        0px 4px 10px rgba(0, 0, 0, 0.5),
+        0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.text-container h1 {
+    font-size: 96px;
+}
+
+.text-container p {
+    font-size: 32px;
+}
+
+button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+}
+
+button:hover {
+    border-bottom-color: white;
+}
+
+.menu-container {
+    text-align: center;
+}
+
+.menu-container h1 {
+    font-size: 64px;
+}
+
+.item-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.menu-item {
+    width: 500px;
+    height: 500px;
+    text-align: center;
+    font-size: 24px;
+    margin: 50px;
+}
+
+.menu-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    object-fit: scale-down;
+}
+
+.contact-container {
+    text-align: center;
+}
+
+.contact-container h1 {
+    font-size: 64px;
+}
+
+.contact-container p {
+    font-size: 32px;
 }
